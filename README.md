@@ -2,7 +2,7 @@
 
 # Hi, I'm Afiq !
 
-### Full-Stack Developer @ UniKL Royal College of Medicine Perak | Bachelor of Computer Science (HONS) Netcentric Computing @ UiTM
+### Full-Stack Developer at UniKL Royal College of Medicine Perak | Master of Science Information Technology
 
 <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=2E96F7&center=true&vCenter=true&width=500&lines=Full-Stack+Developer;React+%7C+Node.js+%7C+Laravel;Building+Real-World+University+Systems;Always+Learning+New+Things" alt="Typing SVG" />
 
