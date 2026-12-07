@@ -2,7 +2,7 @@
 
 ## About Me
 
-I'm a **Software Developer** at **Universiti Kuala Lumpur, Royal College of Medicine Perak (UniKL RCMP)**, where I build and maintain internal web systems used across the university. I'm also pursuing a **Bachelor of Computer Science (Hons) in Netcentric Computing** at **Universiti Teknologi MARA (UiTM)**.
+I'm a **Full-Stack Developer** at **Universiti Kuala Lumpur, Royal College of Medicine Perak (UniKL RCMP)**, where I build and maintain internal web systems used across the university. I'm also a graduated student from **Bachelor of Computer Science (Hons) in Netcentric Computing** at **Universiti Teknologi MARA (UiTM)**.
 
 ```yaml
 role:      Full-Stack Developer @ UniKL RCMP
