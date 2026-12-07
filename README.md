@@ -1,12 +1,5 @@
 ![Feekkk — Wan Afiq Danial, full-stack developer](feekkk-header.gif)
 
-<div align="center">
-  
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/wanafiqdanial03)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:wanafiq.d03@gmail.com)
-
-</div>
-
 <br/>
 
 ## About Me
@@ -28,6 +21,4 @@ interests: Web development, mobile apps, emerging tech
 - 💡 Interested in web development, mobile apps, and emerging technologies
 - 📫 Open to collaborating on interesting projects — reach out anytime!
 
-<div align="center">
-  <i>Don't stop until you make it</i>
-</div>
+![Thanks for stopping by — @Feekkk](feekkk-footer.gif)
