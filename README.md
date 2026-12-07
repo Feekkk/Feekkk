@@ -1,9 +1,7 @@
+![Feekkk — Wan Afiq Danial, full-stack developer](./assets/feekkk-header.gif)
+
 <div align="center">
-
-# Hi, I'm Afiq !
-
-### Full-Stack Developer at UniKL Royal College of Medicine Perak | Master of Science Information Technology
-
+  
 <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=2E96F7&center=true&vCenter=true&width=500&lines=Full-Stack+Developer;React+%7C+Node.js+%7C+Laravel;Building+Real-World+University+Systems;Always+Learning+New+Things" alt="Typing SVG" />
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/wanafiqdanial03)
