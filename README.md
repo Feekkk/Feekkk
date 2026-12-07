@@ -1,7 +1,5 @@
 ![Feekkk — Wan Afiq Danial, full-stack developer](feekkk-header.gif)
 
-<br/>
-
 ## About Me
 
 I'm a **Software Developer** at **Universiti Kuala Lumpur, Royal College of Medicine Perak (UniKL RCMP)**, where I build and maintain internal web systems used across the university. I'm also pursuing a **Bachelor of Computer Science (Hons) in Netcentric Computing** at **Universiti Teknologi MARA (UiTM)**.
