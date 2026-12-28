@@ -1,0 +1,17 @@
+{
+  "login": "Feekkk",
+  "boardName": "WAN AFIQ",
+  "role": "Full-stack developer at UniKL RCMP",
+  "tools": [
+    "React", "Node.js", "Laravel", "MySQL", "Flutter",
+    "TypeScript", "PHP", "C++", "Tailwind CSS", "Vite",
+    "PostgreSQL", "Prisma", "Docker", "Git", "Android Studio",
+    "Cloudflare", "Netlify", "Google Cloud", "Plesk", "Arduino"
+  ],
+  "projects": [
+    { "repo": "pdf-tools", "text": "Merge, arrange and convert files into one PDF" },
+    { "repo": "syaf-portfolio" },
+    { "repo": "site-RoastYourRepo" },
+    { "repo": "neighborhub-fe", "text": "Flutter app for community events, users and announcements" }
+  ]
+}
